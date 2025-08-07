@@ -1,6 +1,6 @@
 # Volleyball League Analysis and Winner Prediction
 
-This project explores data from the Polish Men's Volleyball PlusLiga (2008–2023) to uncover patterns in match outcomes and build a simple predictive model. It demonstrates how data analysis can be used to support strategic decisions in professional sports. Additionally, it analyzes the competitiveness of the league throughout the years documented.
+This project explores data from the Polish Men's Volleyball PlusLiga (2009–2023) to uncover patterns in match outcomes and build a simple predictive model. It demonstrates how data analysis can be used to support strategic decisions in professional sports. Additionally, it analyzes the competitiveness of the league throughout the years documented.
 
 ## Goals
 - Understand the power balance within the league and quantify league competitiveness
@@ -25,8 +25,12 @@ Model accuracy was compared across cross-validation and test sets. A test accura
 ## Files
 - `Volleyball Data Analysis.ipynb`: The complete notebook, including preprocessing, EDA, modeling, and evaluation.
 
+## Data availability
+- The dataset is avilable at https://www.kaggle.com/datasets/kacpergregorowicz/-mens-volleyball-plusliga-20082022
+
 ## Next Steps
 - Try more complex models (e.g., Random Forest, XGBoost)
 - Investigate prediction stability across future seasons
 
 ---
+
